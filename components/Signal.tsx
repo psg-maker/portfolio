@@ -1,0 +1,3 @@
+export default function Signal({variant=0}:{variant?:number}){
+const curves=Array.from({length:46},(_,i)=>{const a=i/45;return Array.from({length:131},(_,j)=>{const t=j/130;const x=22+460*t;const y=205+(a-.5)*180*Math.cos(t*Math.PI*2+variant*.6)-100*Math.sin(t*Math.PI*2+variant*.6)*Math.sin(t*Math.PI)+24*Math.sin(3*t+a*5);return (j?"L":"M")+x.toFixed(1)+" "+y.toFixed(1)}).join(" ")});
+return <svg className="signal" viewBox="0 0 505 400" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth=".9">{curves.map((d,i)=><path key={i} d={d}/>)}</g>{[0,15,30,45].map(i=><circle key={i} cx="482" cy={Number(curves[i].split(" ").at(-1))} r="2.8" fill="currentColor"/>)}</svg>}
