@@ -36,17 +36,18 @@
   {
     "slug": "metaverse-tourism",
     "name": "SceneWalk · 메타버스 관광 플랫폼",
-    "status": "캡스톤 구현",
-    "summary": "시점 전환 지연을 측정하고 근방 광원만 처리하도록 바꿨습니다.",
+    "status": "캡스톤 · 배포 완료",
+    "summary": "3D 맵이 걸을 때마다 끊기는 원인을 직접 녹화한 트레이스로 찾아, 50ms 넘는 멈춤을 13번에서 0번으로 줄였습니다.",
     "image": "metaverse-tourism",
-    "period": "팀 프로젝트 · 정확한 기간·인원 확인 전",
-    "role": "광원 처리 개선과 팀원에게 측정 방법 공유. 구역별 Mesh 축소는 팀 성과입니다.",
-    "architecture": "SG 구역의 장면과 실제 관광지를 연결하고, 장소명·주소로 지도 검색 링크를 구성합니다.",
-    "problem": "최적화 전 프레임 끊김 13건, 최대 지연 1,052ms를 관측했습니다.",
-    "cause": "전체 맵의 광원을 처리하는 비용을 확인해 렌더링 범위를 좁혔습니다.",
-    "result": "팀은 시각 품질을 유지하면서 Mesh를 기존의 약 1/3로 줄였습니다. 출처는 작성자 자기소개 최종본입니다.",
-    "limit": "최적화 후 지연 시간과 FPS는 재측정 자료가 필요합니다.",
-    "link": "https://github.com/LimByungKwan/Aleph_Capstone"
+    "period": "SKT ALEPH 4인 팀 캡스톤 · 2026년 11월 16일~30일",
+    "role": "K-POP 구역 설계·구현, SUNGRAY 오디션 AI, 3D 렌더링·로딩 최적화, 관리자 화면·통계. 코드 작성은 AI에 맡긴 부분이 있고, 문제 발견·측정·수정 방식 결정·검수는 직접 했습니다.",
+    "architecture": "React·Three.js·React Three Fiber·Rapier(3D 월드), Node.js·Express·WebSocket(인증·스탬프·실시간 동기화), Python·FastAPI·LangGraph(AI 가이드·오디션 심사), Supabase(PostgreSQL), Vercel 배포",
+    "problem": "캐릭터로 걸어 다닐 때 화면이 0.1~1초씩 멈췄습니다. 실제 PC Chrome에서 입력 후 화면 반영까지 1.6초가 걸리는 것을 확인했습니다.",
+    "cause": "AI의 첫 추정은 \"CPU 과부하\"였지만, 제 PC에서 직접 녹화한 Chrome 트레이스에서 멈춤 시간의 92%가 셰이더 컴파일 대기였습니다. 멀리 있는 조명을 숨기는 최적화가 켜진 조명 개수를 바꿔, three.js가 모든 재질 셰이더를 다시 컴파일하고 있었습니다.",
+    "result": "셰이더를 시작할 때 미리 컴파일하고, 점광원 개수를 고정한 뒤 가까운 6개만 켜도록 바꿨습니다. 다른 팀원 파일은 건드리지 않도록 새 파일 2개와 공용 파일 4줄로 끝냈습니다. 50ms 넘는 멈춤 13번 → 0번, 가장 긴 프레임 1,057ms → 12ms. 3D 모델 압축으로 17.2MB → 3.6MB, 전체 지도 보기 16 → 32.5 FPS. 오디션 첫 채점 시간 8.7초 → 0.6초.",
+    "limit": "측정 조건이 회차마다 달랐습니다(수정 전은 빌드, 이후는 개발 서버, 걸은 경로도 다름). 조명 고정은 우회 방식이라 팀 합의 후 정식 수정으로 바꿔야 합니다.",
+    "link": "https://github.com/LimByungKwan/Aleph_Capstone",
+    "site": "https://aleph-capstone.vercel.app"
   },
   {
     "slug": "sales-copilot",
