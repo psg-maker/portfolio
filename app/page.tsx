@@ -3,7 +3,7 @@ import Signal from "../components/Signal";
 import projects from "../content/projects.json";
 function Title({en,ko}:{en:string,ko:string}){return <div className="sectiontitle"><small>{en}</small><h2>{ko}</h2></div>}
 export default function Home(){return <main id="main">
-<section className="hero"><div className="intro"><small className="role">FDE / AI Engineer</small><h1>박성근<span>.</span></h1><p>현장에서 본 불편을 데이터로 다시 보고,<br className="wide"/> 막힌 지점을 직접 재서 끝내 굴러가게 만드는 사람.</p><a className="cta" href="#projects">프로젝트 보기 <span>↗</span></a></div><div className="plate"><i>+</i><i>+</i><Signal/><i>+</i><i>+</i></div></section>
+<section className="hero"><div className="intro"><small className="role">PB 인턴</small><h1>박성근<span>.</span></h1><p>현장에서 본 불편을 데이터로 다시 보고,<br className="wide"/> 막힌 지점을 직접 재서 끝내 굴러가게 만드는 사람.</p><a className="cta" href="#projects">프로젝트 보기 <span>↗</span></a></div><div className="plate"><i>+</i><i>+</i><Signal/><i>+</i><i>+</i></div></section>
 <section id="story" className="split"><Title en="My Story" ko="자기소개"/><Story/></section>
 <section id="journey" className="split"><Title en="Journey" ko="성장 과정"/><Journey/></section>
 <section id="metrics"><Title en="Growth in Numbers" ko="13주간의 기록"/><Metrics/></section>
