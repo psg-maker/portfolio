@@ -9,7 +9,7 @@ export default function Home(){return <main id="main">
 <section id="metrics"><Title en="Growth in Numbers" ko="13주간의 기록"/><Metrics/></section>
 <section id="projects"><Title en="Selected Projects" ko="프로젝트"/><div className="cards">{projects.map((p,i)=><a className="card" key={p.slug} href={"/projects/"+p.slug+"/"}><div className={"art tone"+i}><Signal variant={i+1}/>{p.image&&<img src={"/media/"+p.image+".png"} alt={p.name+" 실제 화면"}/>}</div><small>{i<2?"핵심 프로젝트":"추가 프로젝트"} · {p.status}</small><h3>{p.name} <span>↗</span></h3><p>{p.summary}</p></a>)}</div></section>
 
-<section id="resume" className="split"><Title en="Resume & Contact" ko="지원 문서와 연락처"/><div>{[["이력서","resume"],["공용 자기소개서","introduction"],["경력·경험기술서","experience"]].map(([label,file])=><div className="row" key={file}><b>{label}</b><a aria-label={label+" PDF 원문 열람"} href={"/read/"+file+"/"}>PDF 원문 열람 ↗</a></div>)}<div className="row"><b>이메일</b><a href="mailto:qkrtjdrms1@gmail.com">qkrtjdrms1@gmail.com</a></div><div className="row"><b>GitHub</b><a href="https://github.com/psg-maker">psg-maker ↗</a></div></div></section>
+<section id="resume" className="split"><Title en="Resume & Contact" ko="지원 문서와 연락처"/><div>{[["이력서","resume"],["공용 자기소개서","introduction"],["경력 및 경험기술서","experience"]].map(([label,file])=><div className="row" key={file}><b>{label}</b><a aria-label={label+" PDF 원문 열람"} href={"/read/"+file+"/"}>PDF 원문 열람 ↗</a></div>)}<div className="row"><b>이메일</b><a href="mailto:qkrtjdrms1@gmail.com">qkrtjdrms1@gmail.com</a></div><div className="row"><b>GitHub</b><a href="https://github.com/psg-maker">psg-maker ↗</a></div></div></section>
 <section className="closing"><Signal/><h2>끝내 굴러가게 만드는 사람.</h2><a href="#main">처음으로 ↑</a></section></main>}
 
 

@@ -1,10 +1,8 @@
 import {notFound} from "next/navigation";
 const files = [
-  ["bhbu","BHBU 연구 논문","research","media"],
-  ["bhid","BHID 연구 논문","research","media"],
   ["resume","이력서","resume","documents"],
   ["introduction","공용 자기소개서","resume","documents"],
-  ["experience","경력·경험기술서","resume","documents"]
+  ["experience","경력 및 경험기술서","resume","documents"]
 ];
 export function generateStaticParams(){return files.map(([id])=>({id}))}
 export default async function Reader({params}:{params:Promise<{id:string}>}){
