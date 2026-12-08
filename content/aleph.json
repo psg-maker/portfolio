@@ -2,13 +2,6 @@
   "name": "SKT ALEPH",
   "metrics": [
     {
-      "label": "출석",
-      "value": 52,
-      "source": "내 출석 기록",
-      "total": 60,
-      "note": "결석 8일 · 출석률 86.7%"
-    },
-    {
       "label": "리추얼 기록 일수",
       "value": 60,
       "source": "리추얼 JSON · 날짜 중복 제거"
@@ -25,7 +18,7 @@
     },
     {
       "label": "최종 승인 과제",
-      "value": 12,
+      "value": 13,
       "source": "SKT ALEPH 최종 승인 건수 · 본인 확인"
     }
   ],
