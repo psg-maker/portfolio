@@ -14,7 +14,7 @@
     "cause": "관련 거래처 그룹을 합산해 월 200만 원을 넘으면 영업임원 승인 대상으로 분리하는 규칙을 코드로 옮겼습니다. LLM은 설명 초안만 맡고, 설명의 수치를 원자료와 대조하는 검증기를 따로 두었습니다. LLM 키가 없으면 규칙 기반 답변으로 동작합니다.",
     "limit": "가상 데이터 기반이며 실제 회계 시스템 연동은 확인하지 않았습니다. 확장으로 대리점 쪽 화면을 만들어 거래처 정보 변경 건을 주고받는 파이프라인을 구상하고 있습니다.",
     "repo": "비공개 저장소",
-    "pdf": "/documents/sales-copilot-w07.pdf",
+    "pdf": "/documents/sales-copilot-w07.pdf?v=20261214",
     "pdfLabel": "대회 제출 자료(PDF 5쪽)",
     "repoUrl": "https://github.com/psg-maker/-AXwar-sales-copilot"
   },
