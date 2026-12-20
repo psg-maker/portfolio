@@ -22,8 +22,8 @@
     {
       "label": "최종 승인 과제",
       "value": 13,
-      "source": "SKT ALEPH 최종 승인 건수, 본인 확인",
-      "unit": "건"
+      "source": "SKT ALEPH 전체 과제 13건 중 최종 승인 건수, 본인 확인",
+      "unit": "/ 13건"
     }
   ],
   "approved": [],
