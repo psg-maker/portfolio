@@ -23,3 +23,24 @@
   .case-example{padding:6%}
   .award-link{font-size:13px}
 }
+
+.engineering-project{display:grid;grid-template-columns:30% 1fr auto;gap:4%;align-items:center;background:#eef3fb;padding:28px 3%;margin-bottom:36px}
+.engineering-project small,.study-links a{color:var(--blue);font-weight:600;letter-spacing:0}
+.engineering-project h3{font-size:30px;line-height:1.2;margin:8px 0 0;letter-spacing:-.04em}
+.engineering-project span{font-size:24px}
+.engineering-project p,.study-decision,.study-intro{color:#464646;line-height:1.75}
+.study-intro{max-width:800px;font-size:18px;margin-top:10px}
+.study-decision{background:#eef3fb;padding:clamp(20px,3.5vw,42px);margin:32px 0 16px;border:0}
+.study-decision h2{font-size:clamp(23px,3vw,34px);line-height:1.35;letter-spacing:-.045em;font-weight:650;color:var(--ink);margin-bottom:10px}
+.study-decision dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:24px}
+.study-decision dt{font-size:17px;color:#2447b8;font-weight:650;border-top:1px solid #a2b7ec;padding-top:14px;margin-bottom:6px}
+.case dd p+p{margin-top:8px}
+.study-links{display:flex;gap:10px 22px;flex-wrap:wrap}
+.study-links a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:850px){
+  .engineering-project{grid-template-columns:1fr auto;gap:12px;padding:22px 6%}
+  .engineering-project span{grid-column:2;grid-row:1}
+  .engineering-project p{grid-column:1/-1}
+  .study-intro{font-size:16px}
+  .study-decision dl{grid-template-columns:1fr;gap:16px}
+}
